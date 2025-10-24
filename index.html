@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun Rise - Maison d'Hôtes Éco-Luxe | Vallée de l'Ourika, Maroc</title>
+    <meta name="description" content="Découvrez Sun Rise, une expérience d'éco-luxe unique dans la vallée de l'Ourika. Reconnectez-vous avec la nature dans les montagnes de l'Atlas.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀</span>
+                <span class="logo-text">Sun Rise</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#hebergements" class="nav-link">Hébergements</a></li>
+                <li><a href="#activites" class="nav-link">Activités</a></li>
+                <li><a href="#philosophie" class="nav-link">Notre Philosophie</a></li>
+                <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+                <li><a href="#contact" class="nav-link btn-reserve">Réserver</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Sun Rise</h1>
+            <p class="hero-subtitle">Éco-Luxe au Cœur de l'Atlas</p>
+            <p class="hero-description">Vallée de l'Ourika, Marrakech</p>
+            <a href="#contact" class="btn btn-primary">Découvrir l'Expérience</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Explorez</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-content">
+                <div class="section-label">Bienvenue</div>
+                <h2 class="section-title">Une Retraite où le Luxe Rencontre la Nature</h2>
+                <p class="intro-text">
+                    Niché dans la vallée verdoyante de l'Ourika, au pied des majestueuses montagnes de l'Atlas,
+                    Sun Rise est bien plus qu'une maison d'hôtes. C'est une invitation à ralentir, à respirer,
+                    à reconnecter avec l'essentiel.
+                </p>
+                <p class="intro-text">
+                    Ici, le luxe se conjugue avec authenticité. Notre architecture berbère revisitée s'intègre
+                    harmonieusement dans un jardin biologique luxuriant. Chaque détail a été pensé pour offrir
+                    confort raffiné et respect profond de l'environnement.
+                </p>
+                <div class="intro-stats">
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Bio</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Empreinte Carbone</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Sérénité</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hébergements -->
+    <section class="accommodations" id="hebergements">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Hébergements</div>
+                <h2 class="section-title">Votre Sanctuaire Personnel</h2>
+                <p class="section-description">
+                    Trois options d'hébergement exceptionnelles, chacune offrant une expérience unique
+                    en harmonie avec la nature environnante.
+                </p>
+            </div>
+
+            <div class="accommodation-grid">
+                <!-- Suite Montagne -->
+                <div class="accommodation-card" data-aos="fade-up">
+                    <div class="accommodation-image">
+                        <div class="accommodation-badge">Le Plus Populaire</div>
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #8B9556 0%, #D4A574 100%);">
+                            <span class="placeholder-icon">🏔️</span>
+                        </div>
+                    </div>
+                    <div class="accommodation-content">
+                        <h3 class="accommodation-title">Suites Vue Montagne</h3>
+                        <p class="accommodation-description">
+                            Réveillez-vous face aux sommets enneigés de l'Atlas. Nos suites allient élégance
+                            contemporaine et artisanat marocain traditionnel. Terrasse privée, cheminée en pierre,
+                            salle de bain en tadelakt.
+                        </p>
+                        <ul class="accommodation-features">
+                            <li>45 m² · Terrasse privée 15 m²</li>
+                            <li>Vue panoramique sur l'Atlas</li>
+                            <li>Cheminée traditionnelle</li>
+                            <li>Petit-déjeuner bio inclus</li>
+                        </ul>
+                        <div class="accommodation-footer">
+                            <div class="accommodation-price">À partir de <span>180€</span>/nuit</div>
+                            <a href="#contact" class="btn btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bungalow Jardin -->
+                <div class="accommodation-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="accommodation-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #8B9556 0%, #C77B58 100%);">
+                            <span class="placeholder-icon">🌿</span>
+                        </div>
+                    </div>
+                    <div class="accommodation-content">
+                        <h3 class="accommodation-title">Bungalows Jardin Privés</h3>
+                        <p class="accommodation-description">
+                            Immergez-vous dans notre jardin biologique. Bungalows indépendants avec architecture
+                            traditionnelle en pisé, entourés d'oliviers centenaires et de plantes aromatiques.
+                            Intimité absolue garantie.
+                        </p>
+                        <ul class="accommodation-features">
+                            <li>35 m² · Jardin privatif 30 m²</li>
+                            <li>Architecture en pisé authentique</li>
+                            <li>Douche extérieure sous les étoiles</li>
+                            <li>Panier de fruits bio quotidien</li>
+                        </ul>
+                        <div class="accommodation-footer">
+                            <div class="accommodation-price">À partir de <span>150€</span>/nuit</div>
+                            <a href="#contact" class="btn btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Villa Familiale -->
+                <div class="accommodation-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="accommodation-image">
+                        <div class="accommodation-badge">Prestige</div>
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #D4A574 0%, #C77B58 100%);">
+                            <span class="placeholder-icon">🏛️</span>
+                        </div>
+                    </div>
+                    <div class="accommodation-content">
+                        <h3 class="accommodation-title">Villa Familiale avec Piscine</h3>
+                        <p class="accommodation-description">
+                            L'excellence pour les familles ou groupes d'amis. Villa spacieuse avec 3 chambres,
+                            salon berbère, cuisine équipée et piscine chauffée privée. Service personnalisé
+                            avec chef à domicile possible.
+                        </p>
+                        <ul class="accommodation-features">
+                            <li>150 m² · 3 chambres · Piscine 40 m²</li>
+                            <li>Cuisine équipée & salon berbère</li>
+                            <li>Service de majordome inclus</li>
+                            <li>Jusqu'à 6 personnes</li>
+                        </ul>
+                        <div class="accommodation-footer">
+                            <div class="accommodation-price">À partir de <span>450€</span>/nuit</div>
+                            <a href="#contact" class="btn btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activités -->
+    <section class="activities" id="activites">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Expériences</div>
+                <h2 class="section-title">Éveillez Vos Sens</h2>
+                <p class="section-description">
+                    Chaque activité est une invitation à découvrir la richesse culturelle et naturelle
+                    de la vallée de l'Ourika.
+                </p>
+            </div>
+
+            <div class="activities-grid">
+                <div class="activity-card" data-aos="zoom-in">
+                    <div class="activity-icon">🧘</div>
+                    <h3 class="activity-title">Yoga & Méditation</h3>
+                    <p class="activity-description">
+                        Sessions quotidiennes de yoga face aux montagnes. Méditation guidée au lever du soleil.
+                        Reconnectez corps et esprit dans un cadre magique.
+                    </p>
+                </div>
+
+                <div class="activity-card" data-aos="zoom-in" data-aos-delay="50">
+                    <div class="activity-icon">🍲</div>
+                    <h3 class="activity-title">Cuisine Marocaine</h3>
+                    <p class="activity-description">
+                        Cours de cuisine avec notre chef. Du marché local à l'assiette, apprenez les secrets
+                        du tajine, couscous et pâtisseries traditionnelles.
+                    </p>
+                </div>
+
+                <div class="activity-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="activity-icon">💆</div>
+                    <h3 class="activity-title">Hammam & Spa</h3>
+                    <p class="activity-description">
+                        Hammam traditionnel en pierre, massages aux huiles d'argan bio, soins au rhassoul.
+                        Rituel ancestral de purification et détente.
+                    </p>
+                </div>
+
+                <div class="activity-card" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="activity-icon">🥾</div>
+                    <h3 class="activity-title">Randonnées Berbères</h3>
+                    <p class="activity-description">
+                        Découvrez les villages berbères authentiques avec notre guide local. Cascades,
+                        vallées verdoyantes et hospitalité traditionnelle.
+                    </p>
+                </div>
+
+                <div class="activity-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="activity-icon">🎨</div>
+                    <h3 class="activity-title">Artisanat Local</h3>
+                    <p class="activity-description">
+                        Ateliers de poterie, tissage de tapis, calligraphie arabe. Rencontrez les artisans
+                        de la vallée et créez votre souvenir unique.
+                    </p>
+                </div>
+
+                <div class="activity-card" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="activity-icon">🌱</div>
+                    <h3 class="activity-title">Jardinage Biologique</h3>
+                    <p class="activity-description">
+                        Participez à l'entretien de notre jardin permaculture. Récolte de légumes, cueillette
+                        d'herbes aromatiques et ateliers de compostage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophie -->
+    <section class="philosophy" id="philosophie">
+        <div class="container">
+            <div class="philosophy-content">
+                <div class="philosophy-text">
+                    <div class="section-label">Notre Engagement</div>
+                    <h2 class="section-title">Luxe Durable, Âme Préservée</h2>
+                    <p>
+                        Chez Sun Rise, le luxe ne se mesure pas à l'opulence, mais à la qualité de l'expérience
+                        et au respect de notre environnement. Notre approche éco-responsable est au cœur de chaque décision.
+                    </p>
+
+                    <div class="philosophy-features">
+                        <div class="philosophy-feature">
+                            <div class="feature-icon">🌞</div>
+                            <div class="feature-content">
+                                <h4>Énergie Solaire</h4>
+                                <p>100% de notre électricité provient de panneaux solaires. Eau chaude solaire dans toutes les chambres.</p>
+                            </div>
+                        </div>
+
+                        <div class="philosophy-feature">
+                            <div class="feature-icon">🌾</div>
+                            <div class="feature-content">
+                                <h4>Agriculture Locale</h4>
+                                <p>Potager biologique de 2000m². Partenariats avec les fermiers berbères de la vallée.</p>
+                            </div>
+                        </div>
+
+                        <div class="philosophy-feature">
+                            <div class="feature-icon">♻️</div>
+                            <div class="feature-content">
+                                <h4>Zéro Déchet</h4>
+                                <p>Compostage intégral, recyclage, fontaines filtrantes. Pas de plastique à usage unique.</p>
+                            </div>
+                        </div>
+
+                        <div class="philosophy-feature">
+                            <div class="feature-icon">🤝</div>
+                            <div class="feature-content">
+                                <h4>Impact Social</h4>
+                                <p>Emploi local exclusif, formation continue, soutien aux écoles et associations de la vallée.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="philosophy-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #8B9556 0%, #D4A574 100%);">
+                        <span class="placeholder-text">Architecture berbère<br>& jardins biologiques</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="testimonials" id="temoignages">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Témoignages</div>
+                <h2 class="section-title">Ils Ont Vécu l'Expérience</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-right">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Une parenthèse enchantée. Le cadre est à couper le souffle, l'accueil chaleureux
+                        et authentique. Le cours de cuisine avec Fatima était un moment magique. On ne veut plus partir !"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <div class="author-name">Sophie & Marc</div>
+                            <div class="author-location">Paris, France</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Exactement ce que nous cherchions : le luxe sans l'ostentation, le confort dans le respect
+                        de la nature. Les randonnées avec Hamid nous ont fait découvrir des villages hors du temps."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div class="author-info">
+                            <div class="author-name">James & Emma</div>
+                            <div class="author-location">Londres, UK</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-left">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "La villa familiale était parfaite pour nous et nos enfants. Piscine, jardin, confort
+                        absolu. Les sessions de yoga au lever du soleil resteront gravées dans ma mémoire."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">L</div>
+                        <div class="author-info">
+                            <div class="author-name">Laura & Familie</div>
+                            <div class="author-location">Berlin, Allemagne</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Réservation -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-label">Contact</div>
+                    <h2 class="section-title">Réservez Votre Séjour</h2>
+                    <p class="contact-description">
+                        Notre équipe est à votre disposition pour créer un séjour sur mesure,
+                        adapté à vos envies et besoins.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>Douar Setti Fatma<br>Vallée de l'Ourika<br>40000 Marrakech, Maroc</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+212 5 24 XX XX XX<br>WhatsApp disponible</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@sunrise-ourika.com<br>reservation@sunrise-ourika.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Réception 24/7<br>Check-in : 14h - Check-out : 11h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">TripAdvisor</a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Prénom</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Nom</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Arrivée</label>
+                            <input type="date" id="checkin" name="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Départ</label>
+                            <input type="date" id="checkout" name="checkout" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accommodation">Type d'hébergement</label>
+                        <select id="accommodation" name="accommodation" required>
+                            <option value="">Choisissez...</option>
+                            <option value="suite">Suite Vue Montagne</option>
+                            <option value="bungalow">Bungalow Jardin Privé</option>
+                            <option value="villa">Villa Familiale</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Nombre de personnes</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" value="2" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message / Demandes spéciales</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Dites-nous en plus sur vos attentes..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer la Demande</button>
+
+                    <p class="form-note">
+                        Nous vous répondrons dans les 24h. Pour une réservation immédiate,
+                        appelez-nous au +212 5 24 XX XX XX.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">☀</span>
+                        <span class="logo-text">Sun Rise</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Éco-luxe au cœur de l'Atlas<br>
+                        Vallée de l'Ourika, Marrakech
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hebergements">Hébergements</a></li>
+                        <li><a href="#activites">Activités</a></li>
+                        <li><a href="#philosophie">Notre Philosophie</a></li>
+                        <li><a href="#temoignages">Témoignages</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Informations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Conditions de réservation</a></li>
+                        <li><a href="#">Politique d'annulation</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-newsletter-text">
+                        Recevez nos offres spéciales et actualités
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit" class="btn btn-secondary">S'inscrire</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sun Rise - Vallée de l'Ourika. Tous droits réservés.</p>
+                <p class="footer-credits">Conçu avec passion pour un tourisme responsable</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
